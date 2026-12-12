@@ -13,10 +13,11 @@ import streamlit as st
 import model as M
 import nanograd as ng
 
-WEIGHTS_PATH = 'model_weights.npz'
-META_PATH = 'model_meta.json'
-DEMO_DIR = 'demo_samples'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+WEIGHTS_PATH = os.path.join(BASE_DIR, 'model_weights.npz')
+META_PATH = os.path.join(BASE_DIR, 'model_meta.json')
+DEMO_DIR = os.path.join(BASE_DIR, 'demo_samples')
 CLASS_ICONS = {
     'human_body': '\U0001F9CD', 'human_face': '\U0001F642',
     'animal_body': '\U0001F43E', 'animal_face': '\U0001F436',
