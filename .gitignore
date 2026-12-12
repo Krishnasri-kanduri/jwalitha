@@ -1,6 +1,4 @@
-.venv/
-venv/
-processed/
+﻿.venv/
 __pycache__/
 *.pyc
-*.zip
+*.edf
