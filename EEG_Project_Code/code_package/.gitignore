@@ -1,0 +1,5 @@
+.venv/
+processed/
+__pycache__/
+*.pyc
+*.zip

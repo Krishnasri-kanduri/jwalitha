@@ -1,0 +1,37 @@
+Loaded 24000 epochs, 124 channels, 37 timepoints, classes=['human_body', 'human_face', 'animal_body', 'animal_face', 'fruit_vegetable', 'inanimate_object']
+--- Fold 1/3 (train=16000, test=8000) ---
+  KNN: acc=17.25% P=17.54 R=17.25 F1=16.91 (0.4s)
+  SVM: acc=18.80% P=18.80 R=18.80 F1=18.74 (12.5s)
+  MLP: acc=18.54% P=18.54 R=18.54 F1=18.53 (14.4s)
+    epoch 1/6 train_loss=1.7951 val_acc(subsample)=18.20%
+    epoch 2/6 train_loss=1.7890 val_acc(subsample)=17.30%
+    epoch 3/6 train_loss=1.7795 val_acc(subsample)=16.50%
+    epoch 4/6 train_loss=1.7623 val_acc(subsample)=19.20%
+    epoch 5/6 train_loss=1.7442 val_acc(subsample)=21.40%
+    epoch 6/6 train_loss=1.7216 val_acc(subsample)=24.10%
+  CNN-Transformer: acc=25.45% P=25.28 R=25.45 F1=25.20
+  elapsed total: 3.8 min
+--- Fold 2/3 (train=16000, test=8000) ---
+  KNN: acc=17.31% P=17.24 R=17.31 F1=16.86 (0.4s)
+  SVM: acc=18.68% P=18.66 R=18.67 F1=18.60 (12.1s)
+  MLP: acc=18.46% P=18.47 R=18.46 F1=18.46 (13.0s)
+    epoch 1/6 train_loss=1.7961 val_acc(subsample)=15.90%
+    epoch 2/6 train_loss=1.7882 val_acc(subsample)=19.90%
+    epoch 3/6 train_loss=1.7776 val_acc(subsample)=23.20%
+    epoch 4/6 train_loss=1.7577 val_acc(subsample)=26.30%
+    epoch 5/6 train_loss=1.7364 val_acc(subsample)=25.90%
+    epoch 6/6 train_loss=1.7088 val_acc(subsample)=23.30%
+  CNN-Transformer: acc=25.21% P=28.48 R=25.21 F1=24.48
+  elapsed total: 6.7 min
+--- Fold 3/3 (train=16000, test=8000) ---
+  KNN: acc=16.91% P=16.96 R=16.91 F1=16.50 (0.4s)
+  SVM: acc=18.62% P=18.62 R=18.63 F1=18.54 (12.1s)
+  MLP: acc=18.45% P=18.47 R=18.45 F1=18.45 (12.6s)
+    epoch 1/6 train_loss=1.7963 val_acc(subsample)=18.00%
+    epoch 2/6 train_loss=1.7901 val_acc(subsample)=17.20%
+    epoch 3/6 train_loss=1.7840 val_acc(subsample)=19.40%
+    epoch 4/6 train_loss=1.7736 val_acc(subsample)=20.10%
+    epoch 5/6 train_loss=1.7606 val_acc(subsample)=23.50%
+    epoch 6/6 train_loss=1.7418 val_acc(subsample)=21.30%
+  CNN-Transformer: acc=24.09% P=25.03 R=24.09 F1=22.36
+  elapsed total: 9.6 min

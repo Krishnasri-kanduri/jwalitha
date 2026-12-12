@@ -1,0 +1,40 @@
+{
+  "Name": "Visual object ERP EEG dataset (Kaneshiro et al. 2015)",
+  "BIDSVersion": "1.9.0",
+  "HEDVersion": "8.4.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-3.0",
+  "Authors": [
+    "Blair Kaneshiro",
+    "Marcos Perreau Guimaraes",
+    "Hyung-Suk Kim",
+    "Anthony M. Norcia",
+    "Patrick Suppes"
+  ],
+  "ReferencesAndLinks": [
+    "https://purl.stanford.edu/bq914sc3730"
+  ],
+  "Keywords": [
+    "Healthy",
+    "ERP",
+    "Visual ERP",
+    "p300"
+  ],
+  "DatasetDOI": "doi:10.1371/journal.pone.0135697",
+  "GeneratedBy": [
+    {
+      "CodeURL": "https://github.com/NeuroTechX/moabb",
+      "Name": "moabb",
+      "Description": "Mother of All BCI Benchmarks",
+      "Version": "1.5.0dev0"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.1371/journal.pone.0135697",
+      "URL": "https://purl.stanford.edu/bq914sc3730"
+    }
+  ],
+  "PublicationYear": 2015,
+  "Version": "1.0.1"
+}
